@@ -9,17 +9,48 @@ unless you confirm, that it caps at 100 rows, or that confirming emails every on
 These skills carry that knowledge. Install them once and your AI stops improvising the parts that
 matter.
 
-```
-skills/
-├── launchsite-basics/          Ground rules — load this one first
-├── migrate-clients/            Move a roster in from Trainerize, TrueCoach, Everfit, anywhere
-├── migrate-check-in-history/   Backfill past check-ins without silently dropping the answers
-├── import-crm-leads/           Bring leads into the CRM with attribution intact
-├── build-templates/            Workouts, meal plans, forms, habits, supplements — real enums
-├── review-bloodwork/           Run and interpret lab work, inside the coaching boundary
-├── weekly-check-in-review/     The weekly pass, ordered to not burn your usage allowance
-└── onboard-a-new-client/       One client, set up end to end
-```
+**Start here** — [`launchsite-basics`](skills/launchsite-basics/SKILL.md). Ground rules every other
+skill assumes: how the usage allowance is spent, how writes get approved, what is permanently
+unreachable.
+
+**Moving in**
+
+| Skill | |
+| --- | --- |
+| [migrate-clients](skills/migrate-clients/SKILL.md) | A roster from Trainerize, TrueCoach, Everfit, or anywhere |
+| [migrate-check-in-history](skills/migrate-check-in-history/SKILL.md) | Past check-ins, without silently dropping the answers |
+| [import-crm-leads](skills/import-crm-leads/SKILL.md) | Leads into the CRM with attribution intact |
+
+**Coaching**
+
+| Skill | |
+| --- | --- |
+| [onboard-a-new-client](skills/onboard-a-new-client/SKILL.md) | One client, set up end to end |
+| [weekly-check-in-review](skills/weekly-check-in-review/SKILL.md) | The weekly pass, ordered to not burn your allowance |
+| [build-client-plans](skills/build-client-plans/SKILL.md) | A meal plan or program for one person, hitting exact macros |
+| [build-templates](skills/build-templates/SKILL.md) | The reusable library — real enums, real limits |
+| [client-progress-review](skills/client-progress-review/SKILL.md) | Is the plan not working, or not being followed? |
+| [review-bloodwork](skills/review-bloodwork/SKILL.md) | Lab work, inside the coaching boundary |
+| [run-assessments](skills/run-assessments/SKILL.md) | Scored instruments and re-assessment deltas |
+| [track-daily-logs](skills/track-daily-logs/SKILL.md) | Daily fields, wearables, and why a number moved |
+| [teach-your-methodology](skills/teach-your-methodology/SKILL.md) | Make the AI coach the way you coach |
+
+**Sales and growth**
+
+| Skill | |
+| --- | --- |
+| [crm-daily-pipeline](skills/crm-daily-pipeline/SKILL.md) | Who to chase now, what is going cold |
+| [crm-analytics](skills/crm-analytics/SKILL.md) | Which channels work, where deals die |
+| [crm-workflows-and-agents](skills/crm-workflows-and-agents/SKILL.md) | Lead automations and AI prospect agents |
+| [crm-brain](skills/crm-brain/SKILL.md) | What your CRM has actually learned about your business |
+| [crm-forms-and-calendars](skills/crm-forms-and-calendars/SKILL.md) | Applications, quizzes, and booking links |
+
+**Setup**
+
+| Skill | |
+| --- | --- |
+| [coach-automations](skills/coach-automations/SKILL.md) | Client-facing automations that react or run on a schedule |
+| [white-label-branding](skills/white-label-branding/SKILL.md) | Brand the client portal, and what clients can see |
 
 ## Getting started
 
@@ -75,8 +106,8 @@ node scripts/check-skills.mjs
 ## Contributing
 
 Yes, please — particularly column maps for platforms we have not covered (My PT Hub, Kahunas, PT
-Distinction, Hevy Coach) and skills for the `launchpoint_*` gym-operations tools, which v1 does not
-touch.
+Distinction, Hevy Coach) and skills for the `launchpoint_*` gym and studio tools (classes,
+attendance, staff scheduling, timesheets, finance), which nothing here covers yet.
 
 Read [CONTRIBUTING.md](CONTRIBUTING.md) first, and [SAFETY.md](SAFETY.md) if your skill touches
 health data. Both are short.

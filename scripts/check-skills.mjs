@@ -55,6 +55,7 @@ const KNOWN_NON_TOOLS = new Set([
   'coach_notes_for_ai', // a lab-intake field on client_profiles.lab_intake
   'coach_id',           // the ownership column on nearly every table
   'coach_ai_skills',    // the in-app skills table
+  'coach_assigned',     // a crm_build_workflow TRIGGER value, not a tool
 ])
 
 // ── Walk the skills ──────────────────────────────────────────────────────────────────────────
@@ -116,8 +117,14 @@ for (const skill of skillDirs) {
     const text = readFileSync(file, 'utf8')
     checkedFiles += 1
 
+    // `{{ ... }}` spans are template expressions in automation and workflow configs — their
+    // contents are node ids, JSON keys and variables, NOT tool names. Blank them before scanning
+    // so a documented key like `{{ $node["n2"].json.coach_note }}` is not reported as a missing
+    // tool. Replaced with spaces rather than removed so nothing on either side is joined together.
+    const scannable = text.replace(/\{\{[\s\S]*?\}\}/g, m => ' '.repeat(m.length))
+
     // Tool names must be real.
-    for (const match of text.matchAll(TOOL_TOKEN)) {
+    for (const match of scannable.matchAll(TOOL_TOKEN)) {
       const token = match[0]
       if (NAMESPACE_ONLY.test(token) || KNOWN_NON_TOOLS.has(token)) continue
       checkedTokens += 1

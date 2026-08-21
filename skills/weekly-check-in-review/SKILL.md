@@ -29,7 +29,7 @@ Only pull an individual client once you know they need attention.
 ```
 coach_get_recent_check_in     what they just submitted
 coach_get_check_ins           the trend behind it
-coach_get_compliance          are they actually doing the work
+coach_get_compliance          supplement compliance, last 30 days
 coach_get_coach_notes         what the coach already decided
 ```
 

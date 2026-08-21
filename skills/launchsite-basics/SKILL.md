@@ -114,12 +114,41 @@ and for a stale permission memory.
 
 ## Where to go next
 
+**Moving in**
+
 | Job | Skill |
 | --- | --- |
 | Move a roster in from another platform | [migrate-clients](../migrate-clients/SKILL.md) |
 | Backfill past check-ins | [migrate-check-in-history](../migrate-check-in-history/SKILL.md) |
 | Bring leads into the CRM | [import-crm-leads](../import-crm-leads/SKILL.md) |
-| Build or edit library templates | [build-templates](../build-templates/SKILL.md) |
-| Review a blood panel | [review-bloodwork](../review-bloodwork/SKILL.md) |
-| Work through the week's check-ins | [weekly-check-in-review](../weekly-check-in-review/SKILL.md) |
+
+**Coaching**
+
+| Job | Skill |
+| --- | --- |
 | Set up a new client | [onboard-a-new-client](../onboard-a-new-client/SKILL.md) |
+| Work through the week's check-ins | [weekly-check-in-review](../weekly-check-in-review/SKILL.md) |
+| Build a plan for one client | [build-client-plans](../build-client-plans/SKILL.md) |
+| Build or edit library templates | [build-templates](../build-templates/SKILL.md) |
+| Is this client actually progressing? | [client-progress-review](../client-progress-review/SKILL.md) |
+| Review a blood panel | [review-bloodwork](../review-bloodwork/SKILL.md) |
+| Scored assessments and re-assessment | [run-assessments](../run-assessments/SKILL.md) |
+| Daily logs, wearables and tool logs | [track-daily-logs](../track-daily-logs/SKILL.md) |
+| Teach the AI how this coach works | [teach-your-methodology](../teach-your-methodology/SKILL.md) |
+
+**Sales and growth**
+
+| Job | Skill |
+| --- | --- |
+| The daily pipeline pass | [crm-daily-pipeline](../crm-daily-pipeline/SKILL.md) |
+| Which channels work, where deals die | [crm-analytics](../crm-analytics/SKILL.md) |
+| Lead automations and AI agents | [crm-workflows-and-agents](../crm-workflows-and-agents/SKILL.md) |
+| What this CRM has learned | [crm-brain](../crm-brain/SKILL.md) |
+| Forms, quizzes and booking calendars | [crm-forms-and-calendars](../crm-forms-and-calendars/SKILL.md) |
+
+**Setup**
+
+| Job | Skill |
+| --- | --- |
+| Client-facing automations | [coach-automations](../coach-automations/SKILL.md) |
+| Brand the client portal | [white-label-branding](../white-label-branding/SKILL.md) |
