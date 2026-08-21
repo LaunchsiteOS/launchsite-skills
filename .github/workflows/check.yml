@@ -1,0 +1,20 @@
+name: check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  skills:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      # Fails if a skill names a tool that is not in the published contract, links to a skill that
+      # does not exist, has broken frontmatter, or presents a permanently-excluded capability as
+      # usable. No dependencies to install — the checker is stdlib only.
+      - name: Validate skills against the MCP contract
+        run: node scripts/check-skills.mjs

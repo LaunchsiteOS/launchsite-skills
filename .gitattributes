@@ -1,0 +1,3 @@
+# Contributors will be on mixed platforms; keep the repo LF so a Windows checkout does not
+# rewrite every line and turn a one-word fix into a whole-file diff.
+* text=auto eol=lf
